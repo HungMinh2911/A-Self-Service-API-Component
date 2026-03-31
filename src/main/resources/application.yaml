@@ -1,0 +1,29 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /self_service
+
+
+spring:
+  datasource:
+    url: "jdbc:mysql://localhost:3307/Self_Service"
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  signerKey: "fab9d303500a15c2e6943fe342650698c9a3cd92d50a1f1940b73424882bf793"
+  duration: 3600
+
+# Configuration connect to Fineract
+fineract:
+  base-url: "https://your-fineract-domain/fineract-provider/api/v1"
+  tenant: "default"
+
+
+
+
+
